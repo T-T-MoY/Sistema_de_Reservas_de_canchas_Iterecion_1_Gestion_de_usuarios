@@ -19,18 +19,9 @@ import path from 'path';
 // IMPORTACIÓN DE RUTAS
 // ============================================================================
 
-// Gestión de canchas
-import canchaRoutes from './routes/cancha.routes';
-
 // Gestión de usuarios y autenticación
 import authRoutes from './routes/authRoutes';
 import userRoutes from './routes/userRoutes';
-import reservaRoutes from './routes/reserva.routes';
-import pagoRoutes from './routes/pago.routes';
-import eventoRoutes from './routes/evento.routes';
-
-// reportes
-import reportesRoutes from './routes/reportes.routes';
 
 
 // ============================================================================
@@ -89,21 +80,6 @@ app.use('/api/auth', authRoutes);
 
 // Gestión de usuarios
 app.use('/api/usuarios', userRoutes);
-
-// Gestión de canchas
-app.use('/api/canchas', canchaRoutes);
-
-// Gestión de reservas
-app.use('/api/reservas', reservaRoutes);
-
-// Gestión de pagos
-app.use('/api/pagos', pagoRoutes);
-
-// Gestión de eventos y servicios sociales
-app.use('/api/eventos', eventoRoutes);
-
-// Reportes
-app.use('/api/reportes', reportesRoutes);
 // ============================================================================
 // RUTA PRINCIPAL
 // ============================================================================
